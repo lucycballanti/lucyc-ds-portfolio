@@ -1,6 +1,6 @@
 # Lucy Ballanti
 
-Hi, and welcome! I am a sophomore at Oregon State University studying data science and medical humanities. 
+Hi, and welcome! I am a sophomore at Oregon State University studying data science and public health. 
 
 Before studying at OSU, I completed the health sciences track at my high school and studied anatomy and medical assisting. It took a while for me to realize that I did not want to work as a clinician, but instead work to improve healthcare and patient outcomes on a larger, population level. This desire to make a difference on a bigger scale is what led me to data science!
 
@@ -15,7 +15,9 @@ Statistical Analysis:
 - One way ANOVA F - test and post ANOVA t - test analysis
 - Two - sample t - tests
 - Alternative options to the t - test including Welch’s t - test, the sign test, and Wilcoxon Rank - Sum test
-- Writing statistical hypotheses and drawing accurate conclusions 
+- Writing statistical hypotheses and drawing accurate conclusions
+- Simple Linear Regression
+- Multiple comparisons and pairwise comparisons 
 
 Coding and Technology: 
 - Using R and R - markdown 
